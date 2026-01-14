@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: deepgram-proxy
+    env: node
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: DEEPGRAM_API_KEY
+        value: 263f89cff3497d563affe942b925fe2237cc719d
